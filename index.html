@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Management</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h2>New Employees</h2>
+
+      <!-- Form -->
+      <form id="employeeForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Enter Name</label>
+            <input type="text" id="name" placeholder="" />
+          </div>
+
+          <div class="form-group">
+            <label for="profession">Enter Profession</label>
+            <input type="text" id="profession" placeholder="" />
+          </div>
+
+          <div class="form-group">
+            <label for="age">Enter Age</label>
+            <input type="number" id="age" placeholder="" />
+          </div>
+        </div>
+
+        <button type="submit" class="add-btn">Add User</button>
+      </form>
+
+      <!-- Messages -->
+      <div id="errorMessage" class="message error"></div>
+      <div id="successMessage" class="message success"></div>
+
+      <!-- Added Employees Section -->
+      <h3>Added Employees</h3>
+      <div class="employee-count" id="employeeCount">You have 0 Employees.</div>
+      <div id="employeeList" class="employee-list"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
